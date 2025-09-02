@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: rgb(249, 242, 255);
+}
+
+h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+}
+
+#diagram {
+  width: 300px;
+  height: auto;
+  transform: scale(0) rotate(-240deg);
+  opacity: 0;
+  transition: transform 1.2s ease-out, opacity 0.5s ease-out;
+}
+#diagram.animation {
+  transform: scale(1) rotate(0deg);
+  opacity: 1;
+}
+
+svg {
+  width: 100%;
+  height: 100%;
+}
+
+.element {
+  transition: transform 0.2s linear;
+  transform-origin: center;
+}
+.element:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent;
+}
